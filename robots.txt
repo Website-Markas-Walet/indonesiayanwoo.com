@@ -4,4 +4,4 @@ Allow: /
 Disallow: /cms/
 Disallow: /*.md$
 
-Sitemap: https://indonesiayanwoo.com/sitemap_index.xml
+Sitemap: https://indonesiayanwoo.com/sitemap.xml
